@@ -1,0 +1,88 @@
+    body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: rgb(20, 20, 20);
+        }
+
+        section:hover,
+        article:hover,
+        aside:hover {
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+        }
+        nav ul li{
+            margin: 0 15px;
+        }
+
+        header {
+            background-color: black;
+            color: bisque;
+            padding: 20px;
+            text-align: center;
+
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: aquamarine;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: gold;
+            letter-spacing: 1px;
+        }
+
+        section,
+        article,
+        aside {
+            background-color: antiquewhite;
+            margin: 15px;
+            padding: 80px 20px;
+            max-width: 900px;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        .fila {
+            display: flex;
+        }
+
+        .colum {
+            flex: 1;
+            background-color: whitesmoke;
+            padding: 10px;
+            border: 1px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .colum:hover {
+            background-color: lightsalmon;
+        }
+        .foto1{
+            position: absolute;
+            left: 955px;
+            
+
+        }
+        .foto1 img{
+            width: 335px;
+        }
+        .fotoperro{
+            position: absolute;
+            left: 965px;
+        }
+        .fotoperro img{
+            width: 300px;
+        }
